@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 3083814764400449837}
   - component: {fileID: -4253951840535941305}
   - component: {fileID: -8482574996413183530}
+  - component: {fileID: 7036589970318655273}
   m_Layer: 0
   m_Name: key_object5_0
   m_TagString: Untagged
@@ -153,3 +154,17 @@ MonoBehaviour:
   itemName: key_object5_0
   itemIcon: {fileID: -3694137446235709926, guid: 3b8119f6bd5766744896afb7b6ab4d96, type: 3}
   pickupTextPrompt: {fileID: 0}
+--- !u!114 &7036589970318655273
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7008694923569538144}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2cf7f20a9e309f45a0e72a601ee062d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractionText
+  interactionUI: {fileID: 3639083404041984645, guid: 0cb4e215853dcff4eb2c0a49faa3569f, type: 3}
+  interactKey: 102

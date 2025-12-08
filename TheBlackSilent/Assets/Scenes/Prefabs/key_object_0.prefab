@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 4297896520888915670}
   - component: {fileID: -8306649600918872098}
   - component: {fileID: -8312056950182631155}
+  - component: {fileID: 1991248222276793510}
   m_Layer: 0
   m_Name: key_object_0
   m_TagString: Untagged
@@ -153,3 +154,17 @@ BoxCollider2D:
   m_AutoTiling: 0
   m_Size: {x: 0.28, y: 0.75}
   m_EdgeRadius: 0
+--- !u!114 &1991248222276793510
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3493360005445305642}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e2cf7f20a9e309f45a0e72a601ee062d, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::InteractionText
+  interactionUI: {fileID: 3639083404041984645, guid: 0cb4e215853dcff4eb2c0a49faa3569f, type: 3}
+  interactKey: 102
