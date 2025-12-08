@@ -1,0 +1,507 @@
+fileFormatVersion: 2
+guid: b855313030584a24cba4fabe6691da34
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -578858214801157559
+    second: The_Black_Silent (1)_0
+  - first:
+      213: 8639275019324170468
+    second: The_Black_Silent (1)_1
+  - first:
+      213: 659040020025158878
+    second: The_Black_Silent (1)_2
+  - first:
+      213: 8138452980131975328
+    second: The_Black_Silent (1)_3
+  - first:
+      213: 5759292138717788425
+    second: The_Black_Silent (1)_4
+  - first:
+      213: -4275252626037383458
+    second: The_Black_Silent (1)_5
+  - first:
+      213: -6043000506468982697
+    second: The_Black_Silent (1)_6
+  - first:
+      213: -4306435614685040107
+    second: The_Black_Silent (1)_7
+  - first:
+      213: 2409805124001490639
+    second: The_Black_Silent (1)_8
+  - first:
+      213: -7614826373187752631
+    second: The_Black_Silent (1)_9
+  - first:
+      213: 5861424313759064471
+    second: The_Black_Silent (1)_10
+  - first:
+      213: -6302393485308792796
+    second: The_Black_Silent (1)_11
+  - first:
+      213: -1895817356485286731
+    second: The_Black_Silent (1)_12
+  - first:
+      213: 784529496535004029
+    second: The_Black_Silent (1)_13
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WindowsStoreApps
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_0
+      rect:
+        serializedVersion: 2
+        x: 160
+        y: 540
+        width: 31
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 942d573458b77f7f0800000000000000
+      internalID: -578858214801157559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_1
+      rect:
+        serializedVersion: 2
+        x: 191
+        y: 540
+        width: 29
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e029b37bded4e770800000000000000
+      internalID: 8639275019324170468
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_2
+      rect:
+        serializedVersion: 2
+        x: 220
+        y: 540
+        width: 24
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edcad5e0861652900800000000000000
+      internalID: 659040020025158878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_3
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 486
+        width: 34
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a05cf5bdd791f070800000000000000
+      internalID: 8138452980131975328
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_4
+      rect:
+        serializedVersion: 2
+        x: 60
+        y: 486
+        width: 31
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 90939f5afad1def40800000000000000
+      internalID: 5759292138717788425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_5
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 486
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ede5cfb43604ba4c0800000000000000
+      internalID: -4275252626037383458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_6
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 485
+        width: 35
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 750296a7e03f22ca0800000000000000
+      internalID: -6043000506468982697
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_7
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 486
+        width: 37
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5127b9aff977c34c0800000000000000
+      internalID: -4306435614685040107
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_8
+      rect:
+        serializedVersion: 2
+        x: 207
+        y: 485
+        width: 34
+        height: 50
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc6660a1ef8517120800000000000000
+      internalID: 2409805124001490639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_9
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 486
+        width: 15
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 94d2ed732c3b25690800000000000000
+      internalID: -7614826373187752631
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_10
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 486
+        width: 31
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7916273bb56f75150800000000000000
+      internalID: 5861424313759064471
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_11
+      rect:
+        serializedVersion: 2
+        x: 288
+        y: 486
+        width: 29
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 420fe6144866988a0800000000000000
+      internalID: -6302393485308792796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_12
+      rect:
+        serializedVersion: 2
+        x: 318
+        y: 486
+        width: 36
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b4aca3a824b0b5e0800000000000000
+      internalID: -1895817356485286731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: The_Black_Silent (1)_13
+      rect:
+        serializedVersion: 2
+        x: 354
+        y: 486
+        width: 35
+        height: 48
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d73f8c4ab6533ea00800000000000000
+      internalID: 784529496535004029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      The_Black_Silent (1)_0: -578858214801157559
+      The_Black_Silent (1)_1: 8639275019324170468
+      The_Black_Silent (1)_10: 5861424313759064471
+      The_Black_Silent (1)_11: -6302393485308792796
+      The_Black_Silent (1)_12: -1895817356485286731
+      The_Black_Silent (1)_13: 784529496535004029
+      The_Black_Silent (1)_2: 659040020025158878
+      The_Black_Silent (1)_3: 8138452980131975328
+      The_Black_Silent (1)_4: 5759292138717788425
+      The_Black_Silent (1)_5: -4275252626037383458
+      The_Black_Silent (1)_6: -6043000506468982697
+      The_Black_Silent (1)_7: -4306435614685040107
+      The_Black_Silent (1)_8: 2409805124001490639
+      The_Black_Silent (1)_9: -7614826373187752631
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

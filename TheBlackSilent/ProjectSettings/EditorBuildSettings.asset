@@ -6,6 +6,9 @@ EditorBuildSettings:
   serializedVersion: 2
   m_Scenes:
   - enabled: 1
+    path: Assets/Scenes/Start_game.unity
+    guid: 57d237789a36fb14294bdd50984e157b
+  - enabled: 1
     path: Assets/Scenes/OutScene.unity
     guid: 9b07a4cfb2b1de54c971b366255f1f36
   - enabled: 1
@@ -26,5 +29,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/SixScene.unity
     guid: 25c1eb24e898983458c93c0fe75027e5
+  - enabled: 1
+    path: Assets/Scenes/END.unity
+    guid: 72a455c94edf385408d867babf00786b
   m_configObjects: {}
   m_UseUCBPForAssetBundles: 0
